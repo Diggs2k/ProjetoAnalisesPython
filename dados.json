@@ -1,0 +1,45 @@
+{
+    "TipoClientes": [
+        {
+            "Código": "2",
+            "Nome": "Particular"
+        },
+        {
+            "Código": "6",
+            "Nome": "asdf"
+        },
+        {
+            "Código": "10",
+            "Nome": "olaaaa"
+        },
+        {
+            "Código": "88",
+            "Nome": "2"
+        }
+    ],
+    "Clientes": [
+        {
+            "IDCliente": 36,
+            "Nome": "Hugo Ribeiro",
+            "Email": "zxc@gmail.com",
+            "Telemovel": "921234567"
+        }
+    ],
+    "TipoAnalises": [],
+    "Analises": [
+        {
+            "IDAnalise": 36,
+            "Analise": "Hugo Ribeiro",
+            "Preco": "zxc@gmail.com"
+        },
+        {
+            "IDAnalise": 33,
+            "Analise": "Abc",
+            "Preco": 10.0
+        }
+    ],
+    "Pedidos": [],
+    "Resultados": [],
+    "Funcionarios": [],
+    "Utilizadores": []
+}
